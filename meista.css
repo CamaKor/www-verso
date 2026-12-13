@@ -4,7 +4,7 @@
 */
 
 /*YLEISET ALKU */
-.meist {
+.meista {
   min-height: 100vh;
   background-color: #ffffff;
   color: #000000;
@@ -13,7 +13,7 @@
 /* YLEISET LOPPU */
 
 /* MEISTÄ ALKU */
-.meist .about-intro {
+.meista .about-intro {
   display: flex;
   flex-flow: row wrap;
   align-items: flex-start;
@@ -24,33 +24,33 @@
   padding: 47px clamp(24px, 4vw, 58px) 72px;
 }
 
-.meist .about-intro > .about-label,
-.meist .about-intro > .about-title {
+.meista .about-intro > .about-label,
+.meista .about-intro > .about-title {
   flex: 0 0 100%;
 }
 
-.meist .about-label {
+.meista .about-label {
   margin-bottom: 14px;
   font-size: 14px;
   letter-spacing: 2px;
 }
 
-.meist .about-title,
-.meist .tips-title {
+.meista .about-title,
+.meista .tips-title {
   font-family: var(--font-serif);
   font-size: clamp(34px, 3.4vw, 48px);
   font-weight: 400;
 }
 
-.meist .tips-title {
+.meista .tips-title {
   color: var(--brand);
 }
 
-.meist .about-title {
+.meista .about-title {
   margin-bottom: 24px;
 }
 
-.meist .about-image {
+.meista .about-image {
   order: 2;
   flex: 0 1 425px;
   width: 100%;
@@ -59,7 +59,7 @@
   object-fit: cover;
 }
 
-.meist .about-copy-column {
+.meista .about-copy-column {
   order: 3;
   display: flex;
   flex: 1 1 500px;
@@ -70,23 +70,23 @@
   padding-top: 96px;
 }
 
-.meist .about-copy-title,
-.meist .about-copy {
+.meista .about-copy-title,
+.meista .about-copy {
   width: 100%;
 }
 
-.meist .about-copy-title {
+.meista .about-copy-title {
   font-family: var(--font-serif);
   font-size: clamp(26px, 2.3vw, 32px);
   font-weight: 700;
 }
 
-.meist .about-copy {
+.meista .about-copy {
   font-size: clamp(16px, 1.4vw, 20px);
   line-height: 1.55;
 }
 
-.meist .button-link {
+.meista .button-link {
   display: inline-flex;
   flex: 0 0 auto;
   align-items: center;
@@ -99,25 +99,25 @@
   color: #ffffff;
 }
 
-.meist .button-label {
+.meista .button-label {
   display: inline-flex;
   align-items: baseline;
   font-size: 18px;
   font-weight: 700;
 }
 
-.meist .button-label-rest {
+.meista .button-label-rest {
   font-size: 20px;
 }
 /* MEISTÄ LOPPU */
 
 /* ARVOT JA VINKKIKORTIT ALKU */
-.meist .values-section {
+.meista .values-section {
   padding: 72px clamp(24px, 4vw, 58px);
   background-color: var(--pale-green);
 }
 
-.meist .values-grid {
+.meista .values-grid {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
@@ -126,33 +126,33 @@
   margin: 0 auto;
 }
 
-.meist .section-label {
+.meista .section-label {
   color: var(--brand);
   font-size: 20px;
   letter-spacing: 2px;
 }
 
-.meist .values-grid > .section-label {
+.meista .values-grid > .section-label {
   flex: 0 0 100%;
 }
 
-.meist .values-grid > article {
+.meista .values-grid > article {
   display: flex;
   flex: 1 1 250px;
   flex-direction: column;
   gap: 18px;
 }
 
-.meist .value-title,
-.meist .tip-card-title {
+.meista .value-title,
+.meista .tip-card-title {
   color: var(--deep-green);
   font-family: var(--font-serif);
   font-size: 32px;
   font-weight: 300;
 }
 
-.meist .value-description,
-.meist .tip-card-description {
+.meista .value-description,
+.meista .tip-card-description {
   font-size: 18px;
   letter-spacing: 2px;
   line-height: 1.5;
@@ -160,27 +160,27 @@
 /* ARVOT JA VINKKIKORTIT LOPPU */
 
 /* VINKKIOSIO ALKU */
-.meist .tips-section {
+.meista .tips-section {
   max-width: 1440px;
   margin: 0 auto;
   padding: 64px clamp(24px, 4vw, 58px) 72px;
 }
 
-.meist .tips-section > .section-label {
+.meista .tips-section > .section-label {
   margin-bottom: 16px;
 }
 
-.meist .tips-title {
+.meista .tips-title {
   margin-bottom: 36px;
 }
 
-.meist .tip-cards {
+.meista .tip-cards {
   display: flex;
   flex-wrap: wrap;
   gap: 24px;
 }
 
-.meist .tip-cards > article {
+.meista .tip-cards > article {
   display: flex;
   flex: 1 1 240px;
   flex-direction: column;
@@ -192,72 +192,72 @@
   background-color: #ffffff;
 }
 
-.meist .tip-card-title-accent {
+.meista .tip-card-title-accent {
   color: var(--deep-green);
 }
 
-.meist .tip-card-title-suffix {
+.meista .tip-card-title-suffix {
   color: #000000;
 }
 /* VINKKIOSIO LOPPU */
 
 /* MOBIILIN ASETUKSET */
 @media (max-width: 900px) {
-  .meist .about-intro {
+  .meista .about-intro {
     justify-content: flex-start;
   }
 
-  .meist .about-image {
+  .meista .about-image {
     flex: 1 1 280px;
   }
 
-  .meist .about-copy-column {
+  .meista .about-copy-column {
     flex: 1 1 400px;
     padding-top: 32px;
   }
 
-  .meist .tip-cards > article {
+  .meista .tip-cards > article {
     flex-basis: calc(50% - 12px);
   }
 }
 
 @media (max-width: 600px) {
-  .meist .about-intro {
+  .meista .about-intro {
     gap: 18px 24px;
     padding-top: 32px;
     padding-bottom: 48px;
   }
 
-  .meist .about-intro > .about-label,
-  .meist .about-intro > .about-title {
+  .meista .about-intro > .about-label,
+  .meista .about-intro > .about-title {
     margin-bottom: 0;
   }
 
-  .meist .about-image,
-  .meist .about-copy-column {
+  .meista .about-image,
+  .meista .about-copy-column {
     flex-basis: 100%;
     max-width: none;
   }
 
-  .meist .about-copy-column {
+  .meista .about-copy-column {
     padding-top: 0;
   }
 
-  .meist .values-section,
-  .meist .tips-section {
+  .meista .values-section,
+  .meista .tips-section {
     padding-top: 48px;
     padding-bottom: 48px;
   }
 
-  .meist .values-grid {
+  .meista .values-grid {
     gap: 24px;
   }
 
-  .meist .tips-title {
+  .meista .tips-title {
     margin-bottom: 24px;
   }
 
-  .meist .tip-cards > article {
+  .meista .tip-cards > article {
     flex-basis: 100%;
   }
 }
