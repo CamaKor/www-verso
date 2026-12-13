@@ -174,6 +174,13 @@ a {
   margin: 0 auto;
 }
 
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
 /* Alapalkin logomerkki pysyy nimen vieressä ilman päällekkäistä asemointia. */
 .site-footer .footer-logo {
   display: inline-flex;
@@ -196,7 +203,6 @@ a {
 
 /* kuvausteksti ja navigaatiolinkit näkyvät vaaleina tummalla taustalla */
 .footer-tagline {
-  margin-right: auto;
   color: #ffffff;
   font-family: var(--font-serif);
   font-size: 16px;
@@ -206,6 +212,7 @@ a {
 .footer-inner nav {
   display: flex;
   flex-wrap: wrap;
+  margin-left: auto;
   gap: 16px 32px;
 }
 
@@ -276,6 +283,11 @@ a {
     gap: 14px 32px;
   }
 
+  .footer-brand {
+    flex-basis: 100%;
+    gap: 8px;
+  }
+
   .footer-logo {
     font-size: 32px;
   }
@@ -285,12 +297,11 @@ a {
   }
 
   .footer-tagline {
-    flex-basis: 100%;
-    margin: 0 0 16px;
     font-size: 13px;
   }
 
   .footer-inner nav {
+    margin-left: 0;
     gap: 12px 8px;
   }
 
