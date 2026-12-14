@@ -1,0 +1,164 @@
+/* Työpöytä */
+.yhteystiedot {
+    width: 92%;
+    max-width: 1325px;
+    margin: 45px auto 30px;
+    color: var(--deep-green);
+    font-family: var(--font-sans);
+}
+
+.myymala {
+    width: 100%;
+    border-radius: 45px;
+}
+
+.osoite {
+    position: relative;
+    width: 80%;
+    max-width: 920px;
+    margin: -110px auto 110px;
+    padding: 55px 0 70px;
+    background-color: var(--pale-green);
+    font-size: 24px;
+    line-height: 28px;
+    text-align: center;
+}
+
+.sivunimi {
+    color: var(--brand);
+    text-transform: uppercase;
+    font-size: 16px;
+    line-height: 18px;
+}
+
+.yhteystiedot h1, .yhteystiedot h2 {
+    font-family: var(--font-serif);
+    font-weight: normal;
+    line-height: 1.25;
+}
+
+.yhteystiedot h1 {
+    font-size: 60px;
+    margin: 25px 0 30px;
+}
+
+/* Yhteydenotto ja aukioloajat */
+.tiedot {
+    display: flex;
+    justify-content: space-between;
+}
+
+.tiedot section {
+    width: 44%;
+}
+
+.tiedot h2, .rivi {
+    border-bottom: 1px solid #a8b49f;
+}
+
+.tiedot h2 {
+    padding-bottom: 40px;
+    font-size: 40px;
+}
+
+.rivi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 95px;
+    font-size: 22px;
+}
+
+.rivi a:hover {
+    text-decoration: underline;
+}
+
+.toivotus {
+    padding-top: 65px;
+    text-align: center;
+    text-wrap: balance;
+    color: var(--brand);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Pienemmät työpöytänäytöt */
+@media (max-width: 1300px) {
+    .tiedot section {
+        width: 47%;
+    }
+
+    .tiedot h2 {
+        font-size: 3vw;
+    }
+
+    .rivi {
+        font-size: 18px;
+    }
+
+    .toivotus {
+        font-size: 20px;
+    }
+}
+
+/* Mobiili */
+@media (max-width: 768px) {
+    .yhteystiedot {
+        margin: 35px auto 20px;
+    }
+
+    .myymala {
+        border-radius: 16px;
+    }
+
+    .osoite {
+        width: 91%;
+        margin: -30px auto 45px;
+        padding: 15px 0 20px;
+        font-size: 15px;
+        line-height: 17px;
+    }
+
+    .sivunimi {
+        font-size: 10px;
+        line-height: 11px;
+    }
+
+    .yhteystiedot h1 {
+        font-size: 27px;
+        margin: 10px 0 5px;
+    }
+
+    .tiedot {
+        flex-direction: column;
+        width: 96%;
+        margin: auto;
+        gap: 50px;
+    }
+
+    .tiedot section {
+        width: 100%;
+    }
+
+    .tiedot h2 {
+        font-size: 24px;
+        padding-bottom: 25px;
+    }
+
+    .rivi {
+        min-height: 57px;
+        font-size: 16px;
+    }
+
+    .toivotus {
+        padding-top: 45px;
+        font-size: 18px;
+        line-height: 1.4;
+    }
+}
+
+@media (max-width: 380px) {
+    .tiedot h2 {
+        font-size: 6vw;
+    }
+}
