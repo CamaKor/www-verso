@@ -242,31 +242,6 @@ main {
   color: #E8EDDF;
 }
 
-/* MOBIILIN ASETUKSET */
-
-@media (max-width: 600px) {
-
-  .site-footer {
-    padding: 24px;
-  }
-
-  .footer-inner {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-  }
-
-  .site-footer nav {
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-
-  .footer-divider {
-    margin: 0;
-  }
-}
-
-/* ALABANNERI LOPPU */
 
 
 
