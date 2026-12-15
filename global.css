@@ -159,8 +159,7 @@ a {
 .site-footer {
   display: flex;
   width: 100%;
-  min-height: 206px;
-  padding: 30px clamp(24px, 4vw, 58px) 16px;
+  padding: 35px 4%;
   background-color: var(--brand);
 }
 
@@ -201,42 +200,37 @@ a {
   line-height: 1;
 }
 
-/* kuvausteksti ja navigaatiolinkit näkyvät vaaleina tummalla taustalla */
-.footer-tagline {
-  color: #ffffff;
-  font-family: var(--font-serif);
-  font-size: 16px;
-  font-weight: 400;
-}
-
+/* Sosiaalisen median linkit */
 .footer-inner nav {
   display: flex;
   flex-wrap: wrap;
   margin-left: auto;
-  gap: 16px 32px;
+  gap: 24px;
 }
 
 .footer-inner nav > a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  font-size: 18px;
   color: var(--pale-green);
 }
 
-/* Alapalkin erotinviiva */
-.footer-divider {
-  flex: 0 0 100%;
-  width: 100%;
-  height: 1px;
-  border: 0;
-  background-color: var(--pale-green);
+.footer-inner nav svg {
+  width: 22px;
+  height: 22px;
 }
 
-/* Copyright-teksti, erotinviivan alle. */
+.footer-inner nav a:hover,
+.footer-inner nav a:focus {
+  text-decoration: underline;
+}
+
 .copyright {
   color: #ffffff;
   font-family: var(--font-serif);
-  font-size: 16px;
-  font-weight: 400;
-  text-decoration: underline;
-  white-space: nowrap;
+  font-size: 14px;
 }
 /* ALAPALKIN ASETUKSET LOPPU */
 
@@ -264,7 +258,6 @@ a {
 }
 
 @media (max-width: 600px) {
-  /* Alapalkin tiivistäminen mobiiliin */
   .site-nav {
     column-gap: clamp(8px, 2.4vw, 16px);
   }
@@ -273,9 +266,9 @@ a {
     font-size: 14px;
   }
 
+  /* Alapalkin tiivistäminen mobiiliin */
   .site-footer {
-    min-height: 0;
-    padding: 24px;
+    padding: 25px 20px;
   }
 
   .footer-inner {
@@ -296,18 +289,12 @@ a {
     line-height: 32px;
   }
 
-  .footer-tagline {
-    font-size: 13px;
-  }
-
   .footer-inner nav {
     margin-left: 0;
-    gap: 12px 8px;
   }
 
-  .footer-inner nav > a,
-  .copyright {
-    font-size: 13px;
+  .footer-inner nav > a {
+    font-size: 16px;
   }
 }
 /* MOBIILIN ASETUKSET LOPPU */

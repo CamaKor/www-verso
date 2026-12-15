@@ -1,34 +1,37 @@
 <!DOCTYPE html>
 <html lang="fi">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <meta name="description" content="Kukkakauppa Verso - pieni kukkakauppa, suuria tunteita.">
     <title>Tuotteet - Kukkakauppa Verso</title>
+    <link rel="stylesheet" href="global.css">
     <link rel="stylesheet" href="tuotteet.css">
 </head>
 
 <body>
 
-<!-- Yläbanneri -->
-    <div class="ylapalkki">Pieni kukkakauppa. Suuria tunteita.</div>
-
-<!-- Logo ja päävalikko -->
-        <header>
-        <a href="index.html" class="logo">
-            <span class="logokukka">*</span>
-            verso
-            <span class="logoteksti">KUKKAKAUPPA</span>
-        </a>
-
-    <nav>
-    <ul>
-        <li><a href="index.html">Etusivu</a></li>
-        <li><a href="tuotteet.html">Tuotteet</a></li>
-        <li><a href="meista.html">Meistä</a></li>
-       <li><a href="yhteystiedot.html">Yhteystiedot</a></li>
-    </ul>
-    </nav>
+    <!-- Yläpalkki -->
+    <header class="site-header">
+        <div class="announcement-bar">
+            <p class="announcement">Pieni kukkakauppa. Suuria tunteita.</p>
+        </div>
+        <nav class="site-nav" aria-label="Päävalikko">
+            <div class="brand">
+                <a class="brand-logo" href="index.html" aria-label="Kukkakauppa Verso">
+                    <span class="brand-mark" aria-hidden="true">*</span>
+                    <span class="brand-copy">
+                        <span class="brand-name">verso</span>
+                        <span class="brand-tagline">KUKKAKAUPPA</span>
+                    </span>
+                </a>
+            </div>
+            <a href="index.html">Etusivu</a>
+            <a href="tuotteet.html" aria-current="page">Tuotteet</a>
+            <a href="meista.html">Meistä</a>
+            <a href="yhteystiedot.html">Yhteystiedot</a>
+        </nav>
+        <div class="header-divider" aria-hidden="true"></div>
     </header>
 
 <!-- Tuotteet-sivun sisältö -->
@@ -44,145 +47,165 @@
     </div>
 
     <section class="tuotelista" aria-label="Kukkakimput">
-    </main>
         
-    <main class="container">
+    <dic class="container">
 
         <!-- Tuote 1 -->
             <div class="tuote" id="tuote1"><img class="tuotekuva" src="kuvat/tuote1.jpg" alt="Lorem ipsum">
                 <p class="pieni-otsikko">PEHMEÄ & LEIKKISÄ</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
                     <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                    <p>Vivamus scelerisque ut nunc a dapibus. Aliquam ac venenatis lorem. Pellentesque tortor nisl, laoreet eget sem vitae, posuere dictum lorem.</p>
                 </div>
             </div>
 
         <!-- Tuote 2 -->
             <div class="tuote" id="tuote2"><img class="tuotekuva" src="kuvat/tuote2.jpg" alt="Lorem ipsum">
                 <p class="pieni-otsikko">LÄMMIN & ROMANTTINEN</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">45 €</span>
+                    <p>Integer elit elit, lacinia vitae malesuada quis, porttitor dictum lorem. In ac quam diam. Maecenas vel massa in ante faucibus venenatis.</p>
                 </div>
             </div>
 
         <!-- Tuote 3 -->
             <div class="tuote" id="tuote3"><img class="tuotekuva" src="kuvat/tuote3.jpg" alt="Lorem ipsum">
                 <p class="pieni-otsikko">HERKKÄ & AJATON</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">40 €</span>
+                    <p>Fusce pulvinar sapien ut velit lacinia, eget imperdiet libero vestibulum. Nulla condimentum, turpis quis condimentum tempus.</p>
                 </div>
             </div>
 
         <!-- Tuote 4 -->
             <div class="tuote" id="tuote4"><img class="tuotekuva" src="kuvat/tuote4.jpg" alt="Lorem ipsum">
                 <p class="pieni-otsikko">ILOINEN & VALOISA</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">60 €</span>
+                    <p>Curabitur magna elit, porta et bibendum in, maximus at lorem. Proin dictum eleifend ipsum sit amet convallis. Ut quis ex dignissim, varius metus eget, sodales sem.</p>
                 </div>
             </div>
 
         <!-- Tuote 5 -->
             <div class="tuote" id="tuote5"><img class="tuotekuva" src="kuvat/tuote5.jpg" alt="Lorem ipsum">
-                <p class="pieni-otsikko">LÄMMIN & ROMANTTINEN</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <p class="pieni-otsikko">RAIKAS & HEMPEÄ</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">37 €</span>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum nec feugiat nisl, ac sagittis erat. Nullam elementum lectus nisi. Curabitur accumsan, ante ut iaculis mollis, nunc mauris dictum est.</p>
                 </div>
             </div>
 
         <!-- Tuote 6 -->
             <div class="tuote" id="tuote6"><img class="tuotekuva" src="kuvat/tuote6.jpg" alt="Lorem ipsum">
-                <p class="pieni-otsikko">LÄMMIN & ROMANTTINEN</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <p class="pieni-otsikko">HURMAAVA & HERKKÄ</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">30 €</span>
+                    <p>Duis quis ullamcorper mi. Maecenas consequat porta hendrerit. Praesent ultricies quis dolor ut molestie. Suspendisse eu metus ex. Maecenas aliquam urna in nibh convallis, eget placerat justo pharetra.</p>
                 </div>
             </div>
 
         <!-- Tuote 7 -->
             <div class="tuote" id="tuote7"><img class="tuotekuva" src="kuvat/tuote7.jpg" alt="Lorem ipsum">
-                <p class="pieni-otsikko">LÄMMIN & ROMANTTINEN</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <p class="pieni-otsikko">VILLI & VAPAA</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">40 €</span>
+                    <p>Nam vestibulum porttitor felis. Maecenas a ligula at ligula rutrum lobortis ut vel massa. Ut a purus vitae ligula consectetur tempor non quis quam.</p>
                 </div>
             </div>
 
         <!-- Tuote 8 -->
             <div class="tuote" id="tuote8"><img class="tuotekuva" src="kuvat/tuote8.jpg" alt="Lorem ipsum">
-                <p class="pieni-otsikko">LÄMMIN & ROMANTTINEN</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <p class="pieni-otsikko">SULOINEN & SÄIHKYVÄ</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">32 €</span>
+                    <p>Praesent ultrices, urna a lacinia egestas, ligula est consequat tortor, nec ultrices sapien erat in magna. Fusce tempor suscipit tellus.</p>
                 </div>
             </div>
 
         <!-- Tuote 9 -->
             <div class="tuote" id="tuote9"><img class="tuotekuva" src="kuvat/tuote9.jpg" alt="Lorem ipsum">
-                <p class="pieni-otsikko">LÄMMIN & ROMANTTINEN</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <p class="pieni-otsikko">TYYLIKÄS & AJATON</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">50 €</span>
+                    <p>Nunc ut purus ac massa sodales aliquam. Proin at placerat elit. Praesent viverra, diam at porta consequat, turpis est malesuada est, eu blandit velit nisl at tellus. Maecenas vehicula elementum neque.</p>
                 </div>
             </div>
 
         <!-- Tuote 10 -->
             <div class="tuote" id="tuote10"><img class="tuotekuva" src="kuvat/tuote10.jpg" alt="Lorem ipsum">
-                <p class="pieni-otsikko">LÄMMIN & ROMANTTINEN</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <p class="pieni-otsikko">PIRTEÄ & VÄRIKÄS</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">52 €</span>
+                    <p>Curabitur maximus feugiat lacus, quis volutpat dui dignissim at. Curabitur egestas diam quis cursus cursus. Quisque interdum bibendum varius.</p>
                 </div>
             </div>
 
         <!-- Tuote 11 -->
             <div class="tuote" id="tuote11"><img class="tuotekuva" src="kuvat/tuote11.jpg" alt="Lorem ipsum">
-                <p class="pieni-otsikko">LÄMMIN & ROMANTTINEN</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <p class="pieni-otsikko">SEESTEINEN & HARMONINEN</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">60 €</span>
+                    <p>Etiam et enim vitae magna bibendum venenatis. Pellentesque et justo quis mauris sodales commodo ut sed dui. Morbi semper consectetur pretium. Vivamus vestibulum magna odio, eu luctus dui dictum in.</p>
                 </div>
             </div>
 
         <!-- Tuote 12 -->
             <div class="tuote" id="tuote12"><img class="tuotekuva" src="kuvat/tuote12.jpg" alt="Lorem ipsum">
-                <p class="pieni-otsikko">LÄMMIN & ROMANTTINEN</p>
-                <div class="tuotteen-nimi"><h2>Tuotteen nimi</h2>
-                    <span class="hinta">35 €</span>
-                    <p>Lorem ipsum</p>
+                <p class="pieni-otsikko">LUMOAVA & LEMPEÄ</p>
+                <div class="tuotteen-nimi"><h2>Nulla pretium.</h2>
+                    <span class="hinta">47 €</span>
+                    <p>Cras sit amet eleifend lorem, id finibus orci. Duis ultrices, lectus id tempus maximus, sapien elit ultricies quam, porttitor pellentesque velit velit eu turpis. Fusce nec lacinia ipsum.</p>
                 </div>
             </div>
 
             </div>
         </section>
 
+<!-- Pidempään iloa kukista-banneri -->
+        <section class="iloa-banneri">
+            <h2>Pidempään iloa kukista.</h2>
+            <p>Nam imperdiet quam vel eros aliquam auctor.
+            Nulla sollicitudin massa at leo finibus tempus.
+            Pellentesque pretium sodales dui.
+            Sed vestibulum fermentum ligula in vestibulum.
+            Quisque id erat nisi.</p>
+
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1">Lue kukkien hoitovinkit.</a>
+        </section>
+
     </main>
 
-    <!-- Alabanneri Alku -->
-      <footer class="site-footer">
+    <!-- Alapalkki -->
+    <footer class="site-footer">
         <div class="footer-inner">
-          <div class="footer-brand">
-            <a class="footer-logo" href="index.html" aria-label="Kukkakauppa Verso">
-              <span class="footer-logo-mark" aria-hidden="true">*</span>
-              <span>verso</span>
-            </a>
-            <p class="footer-tagline">Mauris efficitur lectus nulla</p>
-          </div>
-          <nav aria-label="Alatubannerin navi">
-    <!-- LISÄÄ LOPUSSA OIKEAT LINKIT -->
-            <a href="etusivu.html">Etusivu</a>
-            <a href="tuotteet.html">Tuotteet</a>
-            <a href="meista.html" aria-current="page">Meistä</a>
-            <a href="yhteystiedot.html">Yhteystiedot</a>
-          </nav>
-          <hr class="footer-divider" aria-hidden="true">
-          <p class="copyright">© 2026 Kukkakauppa Verso</p>
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="footer-logo-mark" aria-hidden="true">*</span>
+                    <span>verso</span>
+                </div>
+                <p class="copyright">© 2026 Kukkakauppa Verso</p>
+            </div>
+
+            <!-- Kuvitteelliset sometilit -->
+            <nav aria-label="Sosiaalinen media">
+                <a href="https://www.facebook.com/kukkakauppaverso.esimerkki">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <circle cx="12" cy="12" r="11"/>
+                        <path fill="var(--brand)" d="M10 23v-8H7v-3.5h3V9c0-3 1.8-4.7 4.6-4.7 1 0 2 .1 2.7.3v3h-1.8c-1.4 0-1.8.7-1.8 1.9v2H17l-.5 3.5h-2.8v8z"/>
+                    </svg>
+                    Facebook
+                </a>
+                <a href="https://www.instagram.com/kukkakauppaverso.esimerkki/">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="6"/>
+                        <circle cx="12" cy="12" r="4.5"/>
+                        <circle cx="18" cy="6" r="1.3" fill="currentColor" stroke="none"/>
+                    </svg>
+                    Instagram
+                </a>
+            </nav>
         </div>
-      </footer>
-      <!-- Alabanneri Loppu -->
+    </footer>
 
 </body>
 </html>
