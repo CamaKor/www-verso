@@ -12,7 +12,6 @@ body {
 
 .content {
     width: 100%;
-    min-height: 80vh;
     background-color: white;
     color: #284B39;
     font-family: var(--font-serif);
@@ -67,7 +66,7 @@ body {
 
 .tuotelista {
     width: 100%;
-    padding: 48px 24px;
+    padding: 0px 24px 30px;
 }
 
 .container {
@@ -77,6 +76,7 @@ body {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     column-gap: 50px;
     row-gap: 70px;
+    padding-bottom: 80px;
 }
 
 /* Yksittäinen tuote */
@@ -133,6 +133,38 @@ body {
     font-size: 14px;
     line-height: 1.5;
     margin-top: 8px;
+}
+
+/* Iloa-banneri */
+
+.iloa-banneri {
+  background-color: #E8EDDF;
+  color: black;
+  text-align: center;
+  padding: 50px 24px 60px;
+  width: 100%;
+}
+
+.iloa-banneri h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(28px, 3.5vw, 38px);
+  font-weight: 400px;
+  margin: 0 0 18px;
+}
+
+.iloa-banneri p {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 850px;
+    margin: 0 auto 18px;
+}
+
+.iloa-banneri a {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    color: black;
+    text-decoration: underline;
 }
 
 /* 3. Responsiivisuus */
