@@ -1,77 +1,18 @@
-
-
-body { 
+body {
     display: flex;
     flex-direction: column;
 }
 
-/* Yläpalkki: Pieni kukkakauppa. Suuria tunteita*/
-.ylapalkki { 
-    background: #284B39;
-    color: white;
-    text-align: center; 
-    padding: 8px 16px; 
-    font-size: .875rem; 
-    letter-spacing: .04em; 
-}
-
-/* Logo */
-.logo { 
-    display: flex; 
-    align-items: center; 
-    flex-wrap: wrap; 
-    gap: 5px; 
-    max-width: 200px; 
-    font-size: 30px;
-    line-height: 1; 
-    text-decoration: none; 
-    color: #284B39; 
-    font-weight: normal;
-}
-
-.logokukka { 
-    font-size: 32px;
-    font-family: Georgia, serif;
-    color: #284B39; 
-    letter-spacing: .12em;
-}
-
-.logoteksti { 
-    flex-basis: 100%; 
-    margin-left: 35px; 
-    font: .65rem Arial, sans-serif; 
-    letter-spacing: .12em; 
-    color: #284B39; 
-}
-
-/* Päävalikko */
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 20px;
-    border-bottom: 1px solid #999;
-    margin: 0 20px;
-}
-
-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 30px;
-    margin: 0;
-    padding: 0;
-}
-
-nav a {
-    text-decoration: none;
-    color: #264936;
-}
-
 main {
-    width: 100%;
+    margin: 0 8px;
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
+}
+
+/* Säilytetään tuotesivun aiemmat tekstivälit. */
+main h1, main h2, main p {
+    margin-block: revert;
 }
 
 .space-around {
@@ -146,6 +87,9 @@ main {
 }
 
 .tuotekuva {
+    box-sizing: content-box;
+    display: inline;
+    border-radius: 0;
     width: 200px;
     height: 200px;
     fill: fit;
@@ -153,95 +97,3 @@ main {
     padding-bottom: 5px;
     margin-left: 40px;
 }
-
-
-/* ALABANNERI ALKU */
-
-.site-footer {
-  background-color: #284B39;
-  color: #E8EDDF;
-  padding: 20px 32px 10px;
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-}
-
-.footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-}
-
-/* LOGO JA TEKSTI VASEMMALLA */
-
-.footer-brand {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.footer-logo {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  color: #E8EDDF;
-  font-family: Georgia, serif;
-  font-size: 28px;
-  font-weight: normal;
-  text-decoration: none;
-}
-
-.footer-logo-mark {
-  font-family: Georgia, serif;
-  font-size: 30px;
-  color: #E8EDDF;
-}
-
-.footer-tagline {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  font-size: 10px;
-  color: #E8EDDF;
-}
-
-/* NAVIGOINTILINKIT OIKEALLA */
-
-.site-footer nav {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-
-.site-footer nav a {
-  color: #E8EDDF;
-  font-family: Arial, sans-serif;
-  font-size: 10px;
-  text-decoration: none;
-}
-
-.site-footer nav a:hover {
-  text-decoration: underline;
-}
-
-/* EROTINVIIVA */
-
-.footer-divider {
-  width: 100%;
-  border: none;
-  border-top: 1px solid #8b9c91;
-  margin: 12px 0;
-}
-
-/* TEKIJÄNOIKEUSTEKSTI */
-
-.copyright {
-  width: 100%;
-  margin: 0;
-  font-family: Arial, sans-serif;
-  font-size: 10px;
-  color: #E8EDDF;
-}
-
-
-
-
