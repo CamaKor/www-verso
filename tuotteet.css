@@ -149,7 +149,7 @@ body {
 .iloa-banneri h2 {
   font-family: var(--font-serif);
   font-size: clamp(28px, 3.5vw, 38px);
-  font-weight: 400px;
+  font-weight: 400;
   margin: 0 0 18px;
 }
 
@@ -191,7 +191,7 @@ body {
 
     .container {
         grid-template-columns: 1fr;
-        row-gap: 400px;
+        row-gap: 40px;
     }
 
     .tuotekuva {
